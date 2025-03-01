@@ -1,10 +1,12 @@
 title: KI und Kopfarbeit
-description: Was kann ChatGPT & Co? Welche Denkwerkzeuge gibt es? Und wie verbinde ich das?
-theme: just-the-docs
+longtitle:        KI und Kopfarbeit
+
+remote_theme:     sighingnow/jekyll-gitbook
+
 
 url: https://tenorix.github.io/ki-und-kopfarbeit
 
-enable_copy_code_button: true
+# enable_copy_code_button: true
 
 # aux_links:
 #  Template Repository: https://github.com/just-the-docs/just-the-docs-template
